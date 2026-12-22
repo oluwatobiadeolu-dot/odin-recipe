@@ -1,0 +1,26 @@
+.selector{
+    background-color:pink;
+    font-family: verdana, Dejavu Sans;
+}
+#second-selector{
+    color: blue;
+    font-size: 36px;
+}
+.third.selector{
+    font-size: 24px;
+}
+#fourth-selector{
+    background-color: green;
+    font-weight: bold;
+}
+.button{
+    font-size: 28px;
+    font-family: helvetica, "Times New Roman", san-serif;
+}
+.click.button{
+    background-color: black;
+    color: white;
+}
+.noclick.button{
+    background-color: yellow;
+}
