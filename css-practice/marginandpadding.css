@@ -1,28 +1,63 @@
-body {
+/* body {
   max-width: 600px;
   margin: 0 auto;
 }
 
 .one {
   background: pink;
-  border: 3px solid blue;
+  border: 3px solid blue; */
   /* CHANGE ME */
-  padding: 32px;
+  /* padding: 32px;
   margin: 12px;
-}
+} */
 
-.two {
+/* .two {
   background: lightblue;
-  border: 3px solid purple;
+  border: 3px solid purple; */
   /* CHANGE ME */
-  margin-bottom: 48px;
+  /* margin-bottom: 48px;
 }
 
 .three {
   background: peachpuff;
   border: 3px solid brown;
-  width: 200px;
+  width: 200px; */
   /* CHANGE ME */
-  padding: 32px;
+  /* padding: 32px;
   margin-left: 150px;
+} */
+
+
+
+/* lesson 2 */
+body {
+  background: gray;
+  font-family: sans-serif;
+}
+
+.card {
+  width: 400px;
+  background: white;
+  margin: 16px auto;
+  padding: 4px;
+}
+
+.title,
+.content,
+.button-container {
+  background: dodgerblue;
+  font-size: 16px;
+  padding: 8px;
+  margin: 10px;
+}
+
+button {
+  background: white;
+  display:block;
+  margin: 0 auto;
+  padding:10px 20px;
+}
+
+.button-container {
+    text-align: center;
 }
